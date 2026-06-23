@@ -1,0 +1,6 @@
+.DS_Store
+__MACOSX/
+# Ignore all zip archives
+*.zip
+# Don't track build/release artifacts
+releases/
